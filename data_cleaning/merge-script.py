@@ -27,7 +27,7 @@ df = df.dropna(subset=["Value"])
 
 # Years 2008-2020 (2008 is when CDL covers the full US)
 df["Year"] = df["Year"].astype(int)
-df = df[df["Year"].between(2008, 2020)]
+df = df[df["Year"].between(2006, 2020)]
 
 # Duplicate check: one row per county-year
 before = len(df)
