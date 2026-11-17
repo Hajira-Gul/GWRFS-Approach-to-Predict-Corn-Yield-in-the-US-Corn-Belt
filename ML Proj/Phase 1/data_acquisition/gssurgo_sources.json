@@ -1,0 +1,78 @@
+{
+  "listing": "https://nrcs.app.box.com/v/soils/folder/233398887779",
+  "public_shared_name": "ug97v4dro9huoc16pima6xi86d606l3e",
+  "files": {
+    "SD": {
+      "state": "SD",
+      "name": "gSSURGO_SD.7z",
+      "id": 2553358678818,
+      "bytes": 681353727
+    },
+    "KS": {
+      "state": "KS",
+      "name": "gSSURGO_KS.7z",
+      "id": 2550649187674,
+      "bytes": 504658659
+    },
+    "IN": {
+      "state": "IN",
+      "name": "gSSURGO_IN.7z",
+      "id": 2550648647476,
+      "bytes": 665359777
+    },
+    "IL": {
+      "state": "IL",
+      "name": "gSSURGO_IL.7z",
+      "id": 2550641144642,
+      "bytes": 824476406
+    },
+    "IA": {
+      "state": "IA",
+      "name": "gSSURGO_IA.7z",
+      "id": 2550637909501,
+      "bytes": 1175553479
+    },
+    "AR": {
+      "state": "AR",
+      "name": "gSSURGO_AR.7z",
+      "id": 2550626761758,
+      "bytes": 296124532
+    },
+    "WI": {
+      "state": "WI",
+      "name": "gSSURGO_WI.7z",
+      "id": 2495843984553,
+      "bytes": 799128406
+    },
+    "OH": {
+      "state": "OH",
+      "name": "gSSURGO_OH.7z",
+      "id": 2495835707698,
+      "bytes": 710439071
+    },
+    "NE": {
+      "state": "NE",
+      "name": "gSSURGO_NE.7z",
+      "id": 2495831862960,
+      "bytes": 640496712
+    },
+    "ND": {
+      "state": "ND",
+      "name": "gSSURGO_ND.7z",
+      "id": 2495827338382,
+      "bytes": 849688002
+    },
+    "MO": {
+      "state": "MO",
+      "name": "gSSURGO_MO.7z",
+      "id": 2495825970875,
+      "bytes": 700126673
+    },
+    "MN": {
+      "state": "MN",
+      "name": "gSSURGO_MN.7z",
+      "id": 2495825850481,
+      "bytes": 1104998038
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "decisions": {
+    "2006": "preserved batch COMPLETED",
+    "2007": "preserved batch COMPLETED",
+    "2008": "already downloaded",
+    "2009": "already downloaded",
+    "2010": "already downloaded",
+    "2011": "already downloaded",
+    "2012": "already downloaded",
+    "2013": "already downloaded",
+    "2014": "already downloaded",
+    "2015": "already downloaded",
+    "2016": "already downloaded",
+    "2017": "already downloaded",
+    "2018": "direct request",
+    "2019": "direct request",
+    "2020": "already downloaded"
+  },
+  "downloads": {
+    "2018": {
+      "rows": 945,
+      "complete_measurement_rows": 945,
+      "measurement_columns": 84,
+      "sha256": "9666828a86db5f327f07cb7d7a06c8399fad38cbaa3fc55c57c9fcf9d3d7896e",
+      "bytes": 1617372
+    },
+    "2019": {
+      "rows": 945,
+      "complete_measurement_rows": 945,
+      "measurement_columns": 84,
+      "sha256": "6e2c2682b917644cf27e353711fcf306590eaf91e2fb04d1eb30da1e4f098697",
+      "bytes": 1615211
+    }
+  }
+}

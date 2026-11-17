@@ -1,0 +1,10 @@
+.venv/
+dataset_cache/
+tmp/
+**/__pycache__/
+**/.ipynb_checkpoints/
+**/*.aux
+**/*.log
+**/*.out
+**/*.toc
+**/*.part

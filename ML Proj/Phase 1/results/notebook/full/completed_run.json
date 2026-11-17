@@ -1,0 +1,10 @@
+{
+  "completed": true,
+  "mode": "full",
+  "experiments": 30,
+  "dataset_sha256": "70603018a01b9225a90cdaf63fb1557b42beaa43ad4ec87c8d0978bd4ef4b6f4",
+  "source_rows": 12354,
+  "model_rows": 12354,
+  "timestamp": "2026-11-17T23:11:57.410884+05:00",
+  "elapsed_minutes": 29.96826510032018
+}

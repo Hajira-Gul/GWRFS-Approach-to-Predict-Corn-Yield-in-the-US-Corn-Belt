@@ -1,0 +1,889 @@
+{
+  "rows": 12354,
+  "counties": 983,
+  "states": 12,
+  "years": [
+    2006,
+    2020
+  ],
+  "yield_rows": 12472,
+  "dropped_rows": 118,
+  "feature_groups": {
+    "soil": [
+      "clay",
+      "sand",
+      "ph",
+      "soc",
+      "bulk_density",
+      "cec",
+      "field_capacity",
+      "awc",
+      "aws",
+      "ksat",
+      "wilting_point"
+    ],
+    "vi": [
+      "ndvi_01",
+      "evi_01",
+      "ndvi_02",
+      "evi_02",
+      "ndvi_03",
+      "evi_03",
+      "ndvi_04",
+      "evi_04",
+      "ndvi_05",
+      "evi_05",
+      "ndvi_06",
+      "evi_06",
+      "ndvi_07",
+      "evi_07",
+      "ndvi_08",
+      "evi_08",
+      "ndvi_09",
+      "evi_09",
+      "ndvi_10",
+      "evi_10",
+      "ndvi_11",
+      "evi_11",
+      "ndvi_12",
+      "evi_12"
+    ],
+    "gpp": [
+      "gpp_01",
+      "gpp_02",
+      "gpp_03",
+      "gpp_04",
+      "gpp_05",
+      "gpp_06",
+      "gpp_07",
+      "gpp_08",
+      "gpp_09",
+      "gpp_10",
+      "gpp_11",
+      "gpp_12"
+    ],
+    "climate": [
+      "ppt_01",
+      "tmin_01",
+      "tmax_01",
+      "tmean_01",
+      "tdmean_01",
+      "vpdmin_01",
+      "vpdmax_01",
+      "ppt_02",
+      "tmin_02",
+      "tmax_02",
+      "tmean_02",
+      "tdmean_02",
+      "vpdmin_02",
+      "vpdmax_02",
+      "ppt_03",
+      "tmin_03",
+      "tmax_03",
+      "tmean_03",
+      "tdmean_03",
+      "vpdmin_03",
+      "vpdmax_03",
+      "ppt_04",
+      "tmin_04",
+      "tmax_04",
+      "tmean_04",
+      "tdmean_04",
+      "vpdmin_04",
+      "vpdmax_04",
+      "ppt_05",
+      "tmin_05",
+      "tmax_05",
+      "tmean_05",
+      "tdmean_05",
+      "vpdmin_05",
+      "vpdmax_05",
+      "ppt_06",
+      "tmin_06",
+      "tmax_06",
+      "tmean_06",
+      "tdmean_06",
+      "vpdmin_06",
+      "vpdmax_06",
+      "ppt_07",
+      "tmin_07",
+      "tmax_07",
+      "tmean_07",
+      "tdmean_07",
+      "vpdmin_07",
+      "vpdmax_07",
+      "ppt_08",
+      "tmin_08",
+      "tmax_08",
+      "tmean_08",
+      "tdmean_08",
+      "vpdmin_08",
+      "vpdmax_08",
+      "ppt_09",
+      "tmin_09",
+      "tmax_09",
+      "tmean_09",
+      "tdmean_09",
+      "vpdmin_09",
+      "vpdmax_09",
+      "ppt_10",
+      "tmin_10",
+      "tmax_10",
+      "tmean_10",
+      "tdmean_10",
+      "vpdmin_10",
+      "vpdmax_10",
+      "ppt_11",
+      "tmin_11",
+      "tmax_11",
+      "tmean_11",
+      "tdmean_11",
+      "vpdmin_11",
+      "vpdmax_11",
+      "ppt_12",
+      "tmin_12",
+      "tmax_12",
+      "tmean_12",
+      "tdmean_12",
+      "vpdmin_12",
+      "vpdmax_12"
+    ],
+    "full": [
+      "clay",
+      "sand",
+      "ph",
+      "soc",
+      "bulk_density",
+      "cec",
+      "field_capacity",
+      "awc",
+      "aws",
+      "ksat",
+      "wilting_point",
+      "ndvi_01",
+      "evi_01",
+      "ndvi_02",
+      "evi_02",
+      "ndvi_03",
+      "evi_03",
+      "ndvi_04",
+      "evi_04",
+      "ndvi_05",
+      "evi_05",
+      "ndvi_06",
+      "evi_06",
+      "ndvi_07",
+      "evi_07",
+      "ndvi_08",
+      "evi_08",
+      "ndvi_09",
+      "evi_09",
+      "ndvi_10",
+      "evi_10",
+      "ndvi_11",
+      "evi_11",
+      "ndvi_12",
+      "evi_12",
+      "gpp_01",
+      "gpp_02",
+      "gpp_03",
+      "gpp_04",
+      "gpp_05",
+      "gpp_06",
+      "gpp_07",
+      "gpp_08",
+      "gpp_09",
+      "gpp_10",
+      "gpp_11",
+      "gpp_12",
+      "ppt_01",
+      "tmin_01",
+      "tmax_01",
+      "tmean_01",
+      "tdmean_01",
+      "vpdmin_01",
+      "vpdmax_01",
+      "ppt_02",
+      "tmin_02",
+      "tmax_02",
+      "tmean_02",
+      "tdmean_02",
+      "vpdmin_02",
+      "vpdmax_02",
+      "ppt_03",
+      "tmin_03",
+      "tmax_03",
+      "tmean_03",
+      "tdmean_03",
+      "vpdmin_03",
+      "vpdmax_03",
+      "ppt_04",
+      "tmin_04",
+      "tmax_04",
+      "tmean_04",
+      "tdmean_04",
+      "vpdmin_04",
+      "vpdmax_04",
+      "ppt_05",
+      "tmin_05",
+      "tmax_05",
+      "tmean_05",
+      "tdmean_05",
+      "vpdmin_05",
+      "vpdmax_05",
+      "ppt_06",
+      "tmin_06",
+      "tmax_06",
+      "tmean_06",
+      "tdmean_06",
+      "vpdmin_06",
+      "vpdmax_06",
+      "ppt_07",
+      "tmin_07",
+      "tmax_07",
+      "tmean_07",
+      "tdmean_07",
+      "vpdmin_07",
+      "vpdmax_07",
+      "ppt_08",
+      "tmin_08",
+      "tmax_08",
+      "tmean_08",
+      "tdmean_08",
+      "vpdmin_08",
+      "vpdmax_08",
+      "ppt_09",
+      "tmin_09",
+      "tmax_09",
+      "tmean_09",
+      "tdmean_09",
+      "vpdmin_09",
+      "vpdmax_09",
+      "ppt_10",
+      "tmin_10",
+      "tmax_10",
+      "tmean_10",
+      "tdmean_10",
+      "vpdmin_10",
+      "vpdmax_10",
+      "ppt_11",
+      "tmin_11",
+      "tmax_11",
+      "tmean_11",
+      "tdmean_11",
+      "vpdmin_11",
+      "vpdmax_11",
+      "ppt_12",
+      "tmin_12",
+      "tmax_12",
+      "tmean_12",
+      "tdmean_12",
+      "vpdmin_12",
+      "vpdmax_12"
+    ]
+  },
+  "join_counts": {
+    "clean_yield": 12472,
+    "vi": 12472,
+    "gpp": 12472,
+    "climate": 12472
+  },
+  "missing_counts": {
+    "clay": 0,
+    "sand": 0,
+    "ph": 0,
+    "soc": 0,
+    "bulk_density": 0,
+    "cec": 0,
+    "field_capacity": 0,
+    "awc": 0,
+    "aws": 0,
+    "ksat": 0,
+    "wilting_point": 0,
+    "ndvi_01": 116,
+    "evi_01": 116,
+    "ndvi_02": 0,
+    "evi_02": 0,
+    "ndvi_03": 0,
+    "evi_03": 0,
+    "ndvi_04": 0,
+    "evi_04": 0,
+    "ndvi_05": 0,
+    "evi_05": 0,
+    "ndvi_06": 0,
+    "evi_06": 0,
+    "ndvi_07": 0,
+    "evi_07": 0,
+    "ndvi_08": 0,
+    "evi_08": 0,
+    "ndvi_09": 0,
+    "evi_09": 0,
+    "ndvi_10": 0,
+    "evi_10": 0,
+    "ndvi_11": 0,
+    "evi_11": 0,
+    "ndvi_12": 0,
+    "evi_12": 0,
+    "gpp_01": 4,
+    "gpp_02": 0,
+    "gpp_03": 0,
+    "gpp_04": 0,
+    "gpp_05": 0,
+    "gpp_06": 0,
+    "gpp_07": 0,
+    "gpp_08": 0,
+    "gpp_09": 0,
+    "gpp_10": 0,
+    "gpp_11": 0,
+    "gpp_12": 1,
+    "ppt_01": 1,
+    "tmin_01": 1,
+    "tmax_01": 1,
+    "tmean_01": 1,
+    "tdmean_01": 1,
+    "vpdmin_01": 1,
+    "vpdmax_01": 1,
+    "ppt_02": 1,
+    "tmin_02": 1,
+    "tmax_02": 1,
+    "tmean_02": 1,
+    "tdmean_02": 1,
+    "vpdmin_02": 1,
+    "vpdmax_02": 1,
+    "ppt_03": 1,
+    "tmin_03": 1,
+    "tmax_03": 1,
+    "tmean_03": 1,
+    "tdmean_03": 1,
+    "vpdmin_03": 1,
+    "vpdmax_03": 1,
+    "ppt_04": 1,
+    "tmin_04": 1,
+    "tmax_04": 1,
+    "tmean_04": 1,
+    "tdmean_04": 1,
+    "vpdmin_04": 1,
+    "vpdmax_04": 1,
+    "ppt_05": 1,
+    "tmin_05": 1,
+    "tmax_05": 1,
+    "tmean_05": 1,
+    "tdmean_05": 1,
+    "vpdmin_05": 1,
+    "vpdmax_05": 1,
+    "ppt_06": 1,
+    "tmin_06": 1,
+    "tmax_06": 1,
+    "tmean_06": 1,
+    "tdmean_06": 1,
+    "vpdmin_06": 1,
+    "vpdmax_06": 1,
+    "ppt_07": 1,
+    "tmin_07": 1,
+    "tmax_07": 1,
+    "tmean_07": 1,
+    "tdmean_07": 1,
+    "vpdmin_07": 1,
+    "vpdmax_07": 1,
+    "ppt_08": 1,
+    "tmin_08": 1,
+    "tmax_08": 1,
+    "tmean_08": 1,
+    "tdmean_08": 1,
+    "vpdmin_08": 1,
+    "vpdmax_08": 1,
+    "ppt_09": 1,
+    "tmin_09": 1,
+    "tmax_09": 1,
+    "tmean_09": 1,
+    "tdmean_09": 1,
+    "vpdmin_09": 1,
+    "vpdmax_09": 1,
+    "ppt_10": 1,
+    "tmin_10": 1,
+    "tmax_10": 1,
+    "tmean_10": 1,
+    "tdmean_10": 1,
+    "vpdmin_10": 1,
+    "vpdmax_10": 1,
+    "ppt_11": 1,
+    "tmin_11": 1,
+    "tmax_11": 1,
+    "tmean_11": 1,
+    "tdmean_11": 1,
+    "vpdmin_11": 1,
+    "vpdmax_11": 1,
+    "ppt_12": 1,
+    "tmin_12": 1,
+    "tmax_12": 1,
+    "tmean_12": 1,
+    "tdmean_12": 1,
+    "vpdmin_12": 1,
+    "vpdmax_12": 1,
+    "lat": 0,
+    "lon": 0,
+    "yield_mt_ha": 0
+  },
+  "sources": [
+    {
+      "file": "data/raw/nass_states/Illinios_crop.csv",
+      "sha256": "f95a68781a537e96be403cdcd02d060dc7e604b04eacfd605ad8a8d6b8089355"
+    },
+    {
+      "file": "data/raw/nass_states/Indiana_crop.csv",
+      "sha256": "b9ece4ecd857d001ec9b25fa256aba82073d7fa9846a425948d319200b2a2ef3"
+    },
+    {
+      "file": "data/raw/nass_states/Iowa_crops.csv",
+      "sha256": "0f6494578f8b779a09baaffe5dd7f564f1616b0965fadc565f93449b9a101a18"
+    },
+    {
+      "file": "data/raw/nass_states/Kansas_crop.csv",
+      "sha256": "c95730a6b6c4487d16fd3fda9de18f0273ef40586cb5565b1f3713465516fdbb"
+    },
+    {
+      "file": "data/raw/nass_states/Nedaska_corn.csv",
+      "sha256": "af3614b0e90ff42e1df6ec8cc687dcd33eeebaac5bf85b9c9fc9c2212db85a25"
+    },
+    {
+      "file": "data/raw/nass_states/North_dakota.csv",
+      "sha256": "c263732d8da8e4f80a2ef3c3d4b8d74d20efcdf5e12d1a4d36dc79a3c066e734"
+    },
+    {
+      "file": "data/raw/nass_states/Ohio_data.csv",
+      "sha256": "407d3a1154faae709ab06fd79c686a97242959f1436b26f65653f624346cde23"
+    },
+    {
+      "file": "data/raw/nass_states/South_Dakota.csv",
+      "sha256": "58dfaf96110a8074423985f5d40f88c85f6e8da22488b5e8b2a89d7933153718"
+    },
+    {
+      "file": "data/raw/nass_states/michigan.csv",
+      "sha256": "bda23c238db042f8929716c79be3c47f11a42d0ba9404138832c66f9060612a3"
+    },
+    {
+      "file": "data/raw/nass_states/minnesota.csv",
+      "sha256": "803961937a8766605c9aff89afe6c036e08c49dfde734b8fbfeb68ae70ed0368"
+    },
+    {
+      "file": "data/raw/nass_states/missouri.csv",
+      "sha256": "a992472bf0bd8cc8d6f59c40000ccf2642572d0a91e1fe28846e3961d08335c3"
+    },
+    {
+      "file": "data/raw/nass_states/wisconsin.csv",
+      "sha256": "1162670bc8f335b21619d3658598c15c399ec7aadca2319dbf2bef8ef9a965ad"
+    },
+    {
+      "file": "data/raw/nass_additional/Arkansas_crop.csv",
+      "sha256": "5e3a79b424acfc1ed09f361ae68e6846b87a4bc32b6bb5a1632439f62e62ef1e"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2006.csv",
+      "sha256": "a5261139c36fd02b071384b88e14be19d990cac29090a7363417842dbe2c9f15"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2007.csv",
+      "sha256": "7677ff8973efac478972c3f562bb7168942c60886c55b4c06f8ccb113feb8438"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2008.csv",
+      "sha256": "fc8565b57f4a85ccdce1f56f51a79cdd74b422b59e5486a95caa2e580eb91e65"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2009.csv",
+      "sha256": "88419785ec4b61f5103f6a3b22bd90ba692bb972918ac555716ab5dd0aa42818"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2010.csv",
+      "sha256": "7dfc35bb9eb490a152189ab52fd47654f5de9fe5442d89a4c8ac06068f134fd5"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2011.csv",
+      "sha256": "f169d9ce8d45f43431f7980aca48ab7d928a507a7f46ef0940a48918d3ff1cd5"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2012.csv",
+      "sha256": "9137aba4ec52a0c825119544a4296a8f1d2dabdab6d5cb483e91c7918cc504dc"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2013.csv",
+      "sha256": "2f7c043100d40cdee7241d8eb5e3ded4f962772f06b4491325687c8c93f2d36c"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2014.csv",
+      "sha256": "e9b72639a732b65255f18107a6d326a9bc2cf5f13231c13a3a6a62c98d6cb860"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2015.csv",
+      "sha256": "eb16d3c12a41e1ece8b689175abbaf41b4193431d0bba385b26f2f5374eb5bae"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2016.csv",
+      "sha256": "e78f1844a576eb7c5ceee5836f2d14cf8e2d5c9db56d19434e752410a789b778"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2017.csv",
+      "sha256": "1051af73599d5241b19bab7068a19218f95e4f5dd3f6cf266a7145cc43ca52ac"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2018.csv",
+      "sha256": "f8dc9153f6dc25a03f39a72c09fab8d7e8f16ae7f234f928be9f671c6f1e9aa9"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2019.csv",
+      "sha256": "cd80be342475ec8aaabfcc4d50938b6673b48e3bb101d6374892869d2d87b271"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_vi_2020.csv",
+      "sha256": "cb2ebfd2749924aa8ff6d55f8c395697ffe93bafd2e5d1a76bf49fbd2d1adace"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2006.csv",
+      "sha256": "ec41fb167df43dd8cf19f4e59f1ac5da56173633990aed243d4917e8f03cd744"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2007.csv",
+      "sha256": "967fa357059ad5c8d7bfb91bc581491758001a37831c8a803db6c83bc4121a26"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2008.csv",
+      "sha256": "1348a583fdc008364ece668ed7a32c8e4121e45e0b77155894b736e3c2366efa"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2009.csv",
+      "sha256": "037f23bc62a117503dd4fa82ba3b0579013e42c644388679dd0c28121f42597f"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2010.csv",
+      "sha256": "cb0a2ca3aab3380a68a7a29705b24ec55b105c66f2de3c876054cf54205f6905"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2011.csv",
+      "sha256": "7af0faf7fc9037efca718fd3bef569f2d387609353157b4228ac4d84c829e32c"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2012.csv",
+      "sha256": "29191aad1f2ce92545d7318661c0720b76b85d5bbb185264596853ff3ffd3923"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2013.csv",
+      "sha256": "b3b5135835b25568992ea8d8ced4e4e90ab7d9747120a86f144949dd5c45d527"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2014.csv",
+      "sha256": "37758b2d3ee7d772ebfd4a5f66e698f2d036c537dc269b57f08b26ec92dc5ec7"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2015.csv",
+      "sha256": "3fdc080f920ac22750b87e07741eb88fd0629d88222f4b517a830c8fc1aa2961"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2016.csv",
+      "sha256": "cad96dfd8bbf00f824372a7eefab00ac81172a9a90277bfca1cc985ce427eeb8"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2017.csv",
+      "sha256": "09d8be2b246009f2f2cb772fd90a86d88752b54aa9bc99f0d7f3b1b83e250404"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2018.csv",
+      "sha256": "4159e80927447021857a4deb7a1c548700fbb63353e9f17bb771a10029732979"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2019.csv",
+      "sha256": "e95ed429c6696f90f1991a6525ce630fb05125ae997a89c22db618e5f56c0fd4"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_vi_2020.csv",
+      "sha256": "051a9e114c39fc1dde726c3a3ff56dd33934410976d842224f1e2de8029dbb8a"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2006.csv",
+      "sha256": "9a1261704e6c276c904aa1ef51e828139f3e91f70a6be12e9746883c5e06a519"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2007.csv",
+      "sha256": "0e66d94e98e4020436a9580bfd5c98f4a435f291796c2ed6be8a611932f3d062"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2008.csv",
+      "sha256": "6e0e82908903648b52db06d9eec2ff2a842643feb6ef980ee565effb5c4e57b7"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2009.csv",
+      "sha256": "7bf6e99266c2f2a8627963f7ee4f900c326edff9fc054990b140004f4be69d73"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2010.csv",
+      "sha256": "b22d18a1bf078cf1f5544dbef2d7beed27c8f21a99959f62f0588ba5cb2e476a"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2011.csv",
+      "sha256": "ac95e7c129a3a32ad2c97ee295225fb656c8ab89b44552e884932855b63e3c9f"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2012.csv",
+      "sha256": "5efd0f46f4d4de2ae5199a619d4f8a77c23b9582db11f5d2413f72f088452e35"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2013.csv",
+      "sha256": "157d6476599c7f73394d57e7bc15e193f4c355a1233a55a198c6176d1f2a1c15"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2014.csv",
+      "sha256": "1795c001bcdfdb5cfbb57decfbb0133247290be39ef1c603ffd601ebd14cd328"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2015.csv",
+      "sha256": "b07a546111aac5d4f97c452aebf546b8e466ebdc93d4aeaf4a4da73e98bac5b6"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2016.csv",
+      "sha256": "950ce681ab7a4544ce026bf3257c1f68b17bef09fef000454b2306a96048bfc5"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2017.csv",
+      "sha256": "a773beac3ab44f4b62d3e36df4f5240cd39080b7fc77a8e9abad208b881402a5"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2018.csv",
+      "sha256": "91440ddfbb5090caa08646985f96f816c5f7c008527189623d3d30e6aa1e4511"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2019.csv",
+      "sha256": "cc2cb814ea9399c6ea2dd5c53943f886fff97ed3ff4f565a72b178cfaa24d311"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_gpp_2020.csv",
+      "sha256": "188ff1a11435525e67a91c96273fa59bfb387d3e4b5fa1fc850ac701ff14501c"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2006.csv",
+      "sha256": "bdc1d7514bf0abd67cd662adbdf2ce1a074b12a0947624532bbed95c378ed63b"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2007.csv",
+      "sha256": "c1532f6d4f0a9a9b77a48f7ce103780aa18527e6c7bf854a3e30b2a686d0c6a4"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2008.csv",
+      "sha256": "982c91adb1c77ff31e33c1b9b61f64e2aafe28f9298e8198ecc443bb3285dbfa"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2009.csv",
+      "sha256": "3fc585c605a451691b72fb1bf63d3c78396c1193ab08f27fe90a508b5dd0f25b"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2010.csv",
+      "sha256": "06c4927c5f2f4a546061ecc0858d23a6b8555279d3a61ec44a2fa0ce1b1fc75b"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2011.csv",
+      "sha256": "c383e22a3ad552b162cf7d9eed9e1fe13ebf55367d66678cccf59b3d8da9c47a"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2012.csv",
+      "sha256": "ccc64fc5eaa152f919046d394046073d7d594443c088c7e79de5796b965f2790"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2013.csv",
+      "sha256": "fa96f14d742ab4f4f69cc0185b755f900f839c06a67bda78950b375881001e13"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2014.csv",
+      "sha256": "d1ef9b59015522a4f26c1ec5117f7c23771f23a6b1250de097d8089b4a636485"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2015.csv",
+      "sha256": "b441be11608a1ba296fc3406b25216696f7a0443829418812ad4c56518d13295"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2016.csv",
+      "sha256": "f5d4b3e0358335fd0357efd4bf48a8d6b55e0e07b2fe50e84d0440d613a6c98d"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2017.csv",
+      "sha256": "762428df2596d750a23a7f3d201fcda0dcdf572224a161f221c8f9fc6d674370"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2018.csv",
+      "sha256": "3edb037fda5cf6c7e9f4c938749e6c1a2a48b274d2c80ae1a3b05bd757a27efd"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2019.csv",
+      "sha256": "bff75bc26198ad6e4472f189bf87112ad5ec8023171f06a62fb393d010f1e557"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_gpp_2020.csv",
+      "sha256": "13a16a79deb486287338101001124776ae4f232e7d689b6796ee64c25f194477"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2006.csv",
+      "sha256": "671af9abd10d56379051d9827615bf1270efb6521ba84a4053f1fdf0e7835cfb"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2007.csv",
+      "sha256": "c8a1876df9435ddb21e8ee510b6d05b83de37b0472f9026d593071a103faf353"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2008.csv",
+      "sha256": "3874f972fe7448f6f3782824564305d9b44ae6062c00ed521db3de8cddee763c"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2009.csv",
+      "sha256": "c466dcf5522abf00c8cbc8b4b64a8b7d35c2cde6541a6f17a1ff41034258ac6f"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2010.csv",
+      "sha256": "f7062c89aa1da08de5e531073c3b5fe38db0f541a2207774515d1c3b9f3364c6"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2011.csv",
+      "sha256": "c28091bd43fb27155998bde74cb5d1fbdc485615f23ac02d5fbb76731390921e"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2012.csv",
+      "sha256": "50234fce7c713893f8921a5128a96815c4cad0b5a077d6b84f1dd1419c0a2cd5"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2013.csv",
+      "sha256": "cfeb2e68ad1c418a8c83a8d23b90237265bc039897a01b1e53318d1193860f61"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2014.csv",
+      "sha256": "2f708663e6fedbd2c7d90652ccf43d1eeab587faadca0c5e6829e6ebd0e89275"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2015.csv",
+      "sha256": "f6fe335341beaa23238e93624ad63b9aaaad2559e1100b6056c3f8bfd173960d"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2016.csv",
+      "sha256": "c0536649c3ff319982fbd057fe864673c05f7ce9c5925a37cd653ac9b5c33b9e"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2017.csv",
+      "sha256": "fbc0072882640cdb6aebd455d0e90dc9eb1bf8407f09ee6b5a7199789e74a483"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2018.csv",
+      "sha256": "9666828a86db5f327f07cb7d7a06c8399fad38cbaa3fc55c57c9fcf9d3d7896e"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2019.csv",
+      "sha256": "6e2c2682b917644cf27e353711fcf306590eaf91e2fb04d1eb30da1e4f098697"
+    },
+    {
+      "file": "data/raw/environmental_features/corn_climate_2020.csv",
+      "sha256": "d5a72ba09680c9c73b49d5682a7dedcad4f8205fae34ddc23479717f4c179128"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2006.csv",
+      "sha256": "8a47da86fab3990258dc3b8457350ffe1edf869169ce602c797c00dbb0d640b2"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2007.csv",
+      "sha256": "9522ee78dabd3f88f04e982a0b09aea78342a059003c41f89569a34a4c687650"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2008.csv",
+      "sha256": "c304863dba83bd39de6936b0c9ccda4b76d676d33d1ad43cf6b9cb6648d9ef5d"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2009.csv",
+      "sha256": "f564849671b82b8e432c135d9b840c5708267f249503bcef4cfca1618cad7b24"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2010.csv",
+      "sha256": "37f45aa583907220101a7703d9ff5b464e623005410fa583bc09054a1fb6fe39"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2011.csv",
+      "sha256": "f636b6580d7c205166404cbbdd3c78ea6e978b2b87e72e47e28435f43c962ed0"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2012.csv",
+      "sha256": "f53288ca02e46f5cc3893dac35669f0500971493fbaf554cca67e020cd08d69c"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2013.csv",
+      "sha256": "2aa8c2e863152ce9236a8a757e07637a9e16c35f70aa30edf5aba4b71bf5a214"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2014.csv",
+      "sha256": "874ea1a4d81c7d5c33adf3c6a4ee87aae317ad804144789d8cfed1df252fecdc"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2015.csv",
+      "sha256": "0200e1525054babc9ce3291ff3e4fe471eeebd3e835b413ad149ad9176506e74"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2016.csv",
+      "sha256": "16c6d7aa7d333c9849fb63b4fedabdc0c126c225d21ad9591303df42303d04f5"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2017.csv",
+      "sha256": "0c62544fe647ecb6e83e27f3b755e95d4298982fa5059a6e965f690aa47505da"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2018.csv",
+      "sha256": "6e1544cdc032222ce8d6edc827a4f0bcce4f654136bb7077eeff96aac7057f76"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2019.csv",
+      "sha256": "a0929b744880c4deb083898467dc4573f43b5d8a35647496512162d7d350152f"
+    },
+    {
+      "file": "data/raw/environmental_arkansas/corn_climate_2020.csv",
+      "sha256": "46d086405bf30e27ab26d52ace3e9e4f31cab1a2dfe1d23194c6ed87b71ca60b"
+    },
+    {
+      "file": "data/raw/gssurgo_county/gssurgo_soil_AR.csv",
+      "sha256": "70d0d2fbf918a3ce8e51aa7f8eee6ae6fc004ac1e1eadd971663a41c397946b1"
+    },
+    {
+      "file": "data/raw/gssurgo_county/gssurgo_soil_IA.csv",
+      "sha256": "d86c1bfa9c365c80761dff005c9880b9ee379f0d65765fc489b7b05baddd4123"
+    },
+    {
+      "file": "data/raw/gssurgo_county/gssurgo_soil_IL.csv",
+      "sha256": "6f1f1d1400cf067af3d5b40ed3a46b8e7432fb8755b171f464be1d73000eaead"
+    },
+    {
+      "file": "data/raw/gssurgo_county/gssurgo_soil_IN.csv",
+      "sha256": "ff41254686f5dde6ab10d6aa6376cf482e3859266951bacc800ac8e311d4d551"
+    },
+    {
+      "file": "data/raw/gssurgo_county/gssurgo_soil_KS.csv",
+      "sha256": "afd41a914720ccd9a6eb4023079e9c4b2ba65d9071dfb982959e83832cf104fe"
+    },
+    {
+      "file": "data/raw/gssurgo_county/gssurgo_soil_MN.csv",
+      "sha256": "1aea14ae477679002896371a4c4a6a38c59475ae1241bf6298d1943e9547468a"
+    },
+    {
+      "file": "data/raw/gssurgo_county/gssurgo_soil_MO.csv",
+      "sha256": "118b86e8f3ea2e2929c7b3bf0db253cb2db9cb21d301bd3f6b2d53a31ac666e0"
+    },
+    {
+      "file": "data/raw/gssurgo_county/gssurgo_soil_ND.csv",
+      "sha256": "7e8f8f470499b7da4bbf1dca66f10f1cce4f9fdc6ca7e21ab1e29d3d6e964370"
+    },
+    {
+      "file": "data/raw/gssurgo_county/gssurgo_soil_NE.csv",
+      "sha256": "dfe1def69be8c4aa85cdff0750a496f30ee2874cb33e3c6d5b05a5cba9d3ff68"
+    },
+    {
+      "file": "data/raw/gssurgo_county/gssurgo_soil_OH.csv",
+      "sha256": "5ab79402d68f49276978770110503694324497682f5caeeaf0f5147fa046d474"
+    },
+    {
+      "file": "data/raw/gssurgo_county/gssurgo_soil_SD.csv",
+      "sha256": "f764663803f64ef66be67151b6b3a0d6bb681a560934746b8e4e2a48e8431733"
+    },
+    {
+      "file": "data/raw/gssurgo_county/gssurgo_soil_WI.csv",
+      "sha256": "1ef5366cab732bb8008caaace9ca3fd6376c3209a8cff6193e9f2f0357bfb81e"
+    }
+  ]
+}

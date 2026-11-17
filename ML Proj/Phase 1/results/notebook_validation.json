@@ -1,0 +1,64 @@
+{
+  "notebook": "main_all_models.ipynb",
+  "notebook_sha256": "152ee15d7260031e3eb9beee7c10e3291bd927399d21b5497cfce7654d1b0ca4",
+  "validated_at": "2026-11-17T23:14:17.057232+05:00",
+  "implementation": "manual_numpy_v2",
+  "full_30_experiments_run": true,
+  "dataset": {
+    "rows": 12354,
+    "counties": 983,
+    "states": 12,
+    "predictors": 131,
+    "train_rows": 8647,
+    "test_rows": 3707,
+    "sha256": "70603018a01b9225a90cdaf63fb1557b42beaa43ad4ec87c8d0978bd4ef4b6f4"
+  },
+  "protocol": {
+    "seed": 42,
+    "folds": 10,
+    "full_grids": true,
+    "fold_workers": 2,
+    "sklearn_imports_blocked": true
+  },
+  "checks": {
+    "aggregate_metrics": 90,
+    "yearly_metrics": 1350,
+    "cv_fold_scores": 3750,
+    "source_hashes": 115,
+    "figures": 15,
+    "paper_comparisons": 30,
+    "selected_svr_kkt_and_equality": true,
+    "candidate_reuse_matches_independent_fits": true
+  },
+  "elapsed_minutes": 29.96826510032018,
+  "environment": {
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+    "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "compiled_manual_loops": true,
+    "numba": "0.61.0"
+  },
+  "report": {
+    "pdf": {
+      "file": "report.pdf",
+      "sha256": "72edbd261c8794188b67976a6311efaa3fabf74bfef13c573eee6ec79cd254c1"
+    },
+    "tex": {
+      "file": "report.tex",
+      "sha256": "ac5dde1df85fdf1ba93c1a8ab0e3317a1da97f458dc4d826e7dd111f0ae6ab77"
+    },
+    "compiled": true,
+    "overfull_boxes": 0,
+    "visually_reviewed": true,
+    "pages": 11
+  },
+  "notebook_has_latex_generation": false,
+  "other_implementation_files_required": false,
+  "temporary_report_builders_removed": true,
+  "editorial_update": {
+    "date": "2026-11-18",
+    "scope": "Group-voice markdown and one comment; executable logic and saved outputs unchanged."
+  }
+}

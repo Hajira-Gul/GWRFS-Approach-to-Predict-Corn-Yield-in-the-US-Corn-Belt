@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "rows": 12354,
+  "counties": 983,
+  "states": 12,
+  "years": 15,
+  "predictors": 131,
+  "sha256": "e6bc0e198dd53d08b360bea4077508438affc5dff9bed3fe36f52dfcb17a02fc",
+  "scope": "Alternative extraction of all paper variable groups; same historical study window; not exact original author data"
+}

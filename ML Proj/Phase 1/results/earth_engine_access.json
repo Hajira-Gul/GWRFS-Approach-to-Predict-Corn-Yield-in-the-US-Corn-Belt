@@ -1,0 +1,66 @@
+{
+  "MODIS/006/MOD13Q1": {
+    "images_2006_2020": 345,
+    "bands": [
+      "NDVI",
+      "EVI",
+      "DetailedQA",
+      "sur_refl_b01",
+      "sur_refl_b02",
+      "sur_refl_b03",
+      "sur_refl_b07",
+      "ViewZenith",
+      "SolarZenith",
+      "RelativeAzimuth",
+      "DayOfYear",
+      "SummaryQA"
+    ]
+  },
+  "MODIS/061/MOD13Q1": {
+    "images_2006_2020": 345,
+    "bands": [
+      "NDVI",
+      "EVI",
+      "DetailedQA",
+      "sur_refl_b01",
+      "sur_refl_b02",
+      "sur_refl_b03",
+      "sur_refl_b07",
+      "ViewZenith",
+      "SolarZenith",
+      "RelativeAzimuth",
+      "DayOfYear",
+      "SummaryQA"
+    ]
+  },
+  "MODIS/006/MOD17A2H": {
+    "images_2006_2020": 690,
+    "bands": [
+      "Gpp",
+      "PsnNet",
+      "Psn_QC"
+    ]
+  },
+  "MODIS/061/MOD17A2H": {
+    "images_2006_2020": 0,
+    "bands": []
+  },
+  "OREGONSTATE/PRISM/AN81d": {
+    "images_2006_2020": 5478,
+    "bands": [
+      "ppt",
+      "tmean",
+      "tmin",
+      "tmax",
+      "tdmean",
+      "vpdmin",
+      "vpdmax"
+    ]
+  },
+  "USDA/NASS/CDL": {
+    "images_2006_2020": 16,
+    "bands": [
+      "cropland"
+    ]
+  }
+}

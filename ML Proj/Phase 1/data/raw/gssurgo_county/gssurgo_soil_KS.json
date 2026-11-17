@@ -1,0 +1,54 @@
+{
+  "state": "KS",
+  "county_rows": 105,
+  "missing_values": {
+    "clay": 0,
+    "sand": 0,
+    "ph": 0,
+    "soc": 0,
+    "bulk_density": 0,
+    "cec": 0,
+    "field_capacity": 0,
+    "awc": 0,
+    "aws": 0,
+    "ksat": 0,
+    "wilting_point": 0
+  },
+  "overlap_rows_with_missing_acres": 0,
+  "county_area_aggregation": "muaoverlap overlap acreage; not corn masked",
+  "depth_cm": [
+    0,
+    100
+  ],
+  "source": "official USDA gSSURGO state geodatabase, current downloaded release",
+  "horizon_fields": {
+    "clay": "claytotal_r",
+    "sand": "sandtotal_r",
+    "ph": "ph1to1h2o_r",
+    "bulk_density": "dbthirdbar_r",
+    "cec": "cec7_r",
+    "field_capacity": "wthirdbar_r",
+    "awc": "awc_r",
+    "ksat": "ksat_r",
+    "wilting_point": "wfifteenbar_r"
+  },
+  "stocks": {
+    "soc": "Valu1.soc0_100 (g C/m2)",
+    "aws": "Valu1.aws0_100 (mm)"
+  },
+  "units": {
+    "clay": "percent",
+    "sand": "percent",
+    "ph": "pH",
+    "soc": "g C/m2",
+    "bulk_density": "g/cm3",
+    "cec": "meq/100g",
+    "field_capacity": "cm3/cm3",
+    "awc": "cm/cm",
+    "aws": "mm",
+    "ksat": "micrometres/second",
+    "wilting_point": "cm3/cm3"
+  },
+  "normalization": "Observed depth, component and county area weights normalized separately per property; coverage retained in companion CSV",
+  "sha256": "afd41a914720ccd9a6eb4023079e9c4b2ba65d9071dfb982959e83832cf104fe"
+}

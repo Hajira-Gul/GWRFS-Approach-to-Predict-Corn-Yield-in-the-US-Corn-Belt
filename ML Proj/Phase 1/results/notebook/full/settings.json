@@ -1,0 +1,91 @@
+{
+  "mode": "full",
+  "seed": 42,
+  "test_fraction": 0.3,
+  "cv_folds": 10,
+  "cv_shuffle": false,
+  "scoring": "mean_validation_mse (minimize)",
+  "search_jobs": 2,
+  "grids": {
+    "MLR": {},
+    "PLSR": {
+      "n_components": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "SVR": {
+      "C": [
+        1.0,
+        10.0,
+        50.0
+      ],
+      "epsilon": [
+        0.1,
+        0.2
+      ]
+    },
+    "DTR": {
+      "max_depth": [
+        5,
+        10,
+        15,
+        20,
+        null
+      ],
+      "min_samples_split": [
+        2,
+        5,
+        10
+      ],
+      "min_samples_leaf": [
+        1,
+        2,
+        5
+      ]
+    },
+    "RFR": {
+      "n_estimators": [
+        100,
+        200
+      ],
+      "max_depth": [
+        10,
+        20,
+        null
+      ],
+      "min_samples_leaf": [
+        1,
+        2,
+        5
+      ]
+    }
+  },
+  "implementation": "manual_numpy_v2",
+  "gwrfr": {
+    "n_neighbors": 120,
+    "n_estimators": 100,
+    "max_depth": 15,
+    "min_samples_leaf": 2,
+    "local_weight": 0.75,
+    "random_state": 42
+  },
+  "source_rows": 12354,
+  "model_rows": 12354,
+  "train_rows": 8647,
+  "test_rows": 3707,
+  "dataset_sha256": "70603018a01b9225a90cdaf63fb1557b42beaa43ad4ec87c8d0978bd4ef4b6f4",
+  "environment": {
+    "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+    "platform": "macOS-26.1-arm64-arm-64bit-Mach-O",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "compiled_manual_loops": true,
+    "numba": "0.61.0"
+  }
+}

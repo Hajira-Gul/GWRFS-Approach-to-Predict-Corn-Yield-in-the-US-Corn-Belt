@@ -1,0 +1,351 @@
+{
+  "project": "just-for-fun-483407",
+  "state_fips": "05",
+  "years": {
+    "2007": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "967fa357059ad5c8d7bfb91bc581491758001a37831c8a803db6c83bc4121a26",
+        "bytes": 23743
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "c1532f6d4f0a9a9b77a48f7ce103780aa18527e6c7bf854a3e30b2a686d0c6a4",
+        "bytes": 15143
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "9522ee78dabd3f88f04e982a0b09aea78342a059003c41f89569a34a4c687650",
+        "bytes": 67347
+      }
+    },
+    "2008": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "1348a583fdc008364ece668ed7a32c8e4121e45e0b77155894b736e3c2366efa",
+        "bytes": 23705
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "982c91adb1c77ff31e33c1b9b61f64e2aafe28f9298e8198ecc443bb3285dbfa",
+        "bytes": 15089
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "c304863dba83bd39de6936b0c9ccda4b76d676d33d1ad43cf6b9cb6648d9ef5d",
+        "bytes": 67022
+      }
+    },
+    "2006": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "ec41fb167df43dd8cf19f4e59f1ac5da56173633990aed243d4917e8f03cd744",
+        "bytes": 23746
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "bdc1d7514bf0abd67cd662adbdf2ce1a074b12a0947624532bbed95c378ed63b",
+        "bytes": 15152
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "8a47da86fab3990258dc3b8457350ffe1edf869169ce602c797c00dbb0d640b2",
+        "bytes": 67298
+      }
+    },
+    "2010": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "cb0a2ca3aab3380a68a7a29705b24ec55b105c66f2de3c876054cf54205f6905",
+        "bytes": 23723
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "06c4927c5f2f4a546061ecc0858d23a6b8555279d3a61ec44a2fa0ce1b1fc75b",
+        "bytes": 15135
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "37f45aa583907220101a7703d9ff5b464e623005410fa583bc09054a1fb6fe39",
+        "bytes": 67273
+      }
+    },
+    "2011": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "7af0faf7fc9037efca718fd3bef569f2d387609353157b4228ac4d84c829e32c",
+        "bytes": 23789
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "c383e22a3ad552b162cf7d9eed9e1fe13ebf55367d66678cccf59b3d8da9c47a",
+        "bytes": 15179
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "f636b6580d7c205166404cbbdd3c78ea6e978b2b87e72e47e28435f43c962ed0",
+        "bytes": 67222
+      }
+    },
+    "2009": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "037f23bc62a117503dd4fa82ba3b0579013e42c644388679dd0c28121f42597f",
+        "bytes": 23680
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "3fc585c605a451691b72fb1bf63d3c78396c1193ab08f27fe90a508b5dd0f25b",
+        "bytes": 15092
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "f564849671b82b8e432c135d9b840c5708267f249503bcef4cfca1618cad7b24",
+        "bytes": 67541
+      }
+    },
+    "2013": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "b3b5135835b25568992ea8d8ced4e4e90ab7d9747120a86f144949dd5c45d527",
+        "bytes": 23727
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "fa96f14d742ab4f4f69cc0185b755f900f839c06a67bda78950b375881001e13",
+        "bytes": 15103
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "2aa8c2e863152ce9236a8a757e07637a9e16c35f70aa30edf5aba4b71bf5a214",
+        "bytes": 67288
+      }
+    },
+    "2014": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "37758b2d3ee7d772ebfd4a5f66e698f2d036c537dc269b57f08b26ec92dc5ec7",
+        "bytes": 23704
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "d1ef9b59015522a4f26c1ec5117f7c23771f23a6b1250de097d8089b4a636485",
+        "bytes": 15103
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "874ea1a4d81c7d5c33adf3c6a4ee87aae317ad804144789d8cfed1df252fecdc",
+        "bytes": 66931
+      }
+    },
+    "2012": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "29191aad1f2ce92545d7318661c0720b76b85d5bbb185264596853ff3ffd3923",
+        "bytes": 23730
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "ccc64fc5eaa152f919046d394046073d7d594443c088c7e79de5796b965f2790",
+        "bytes": 15127
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "f53288ca02e46f5cc3893dac35669f0500971493fbaf554cca67e020cd08d69c",
+        "bytes": 67280
+      }
+    },
+    "2015": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "3fdc080f920ac22750b87e07741eb88fd0629d88222f4b517a830c8fc1aa2961",
+        "bytes": 23686
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "b441be11608a1ba296fc3406b25216696f7a0443829418812ad4c56518d13295",
+        "bytes": 15091
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "0200e1525054babc9ce3291ff3e4fe471eeebd3e835b413ad149ad9176506e74",
+        "bytes": 67268
+      }
+    },
+    "2016": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "cad96dfd8bbf00f824372a7eefab00ac81172a9a90277bfca1cc985ce427eeb8",
+        "bytes": 23729
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "f5d4b3e0358335fd0357efd4bf48a8d6b55e0e07b2fe50e84d0440d613a6c98d",
+        "bytes": 15070
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "16c6d7aa7d333c9849fb63b4fedabdc0c126c225d21ad9591303df42303d04f5",
+        "bytes": 67312
+      }
+    },
+    "2017": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "09d8be2b246009f2f2cb772fd90a86d88752b54aa9bc99f0d7f3b1b83e250404",
+        "bytes": 23691
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "762428df2596d750a23a7f3d201fcda0dcdf572224a161f221c8f9fc6d674370",
+        "bytes": 15071
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "0c62544fe647ecb6e83e27f3b755e95d4298982fa5059a6e965f690aa47505da",
+        "bytes": 67605
+      }
+    },
+    "2019": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "e95ed429c6696f90f1991a6525ce630fb05125ae997a89c22db618e5f56c0fd4",
+        "bytes": 23703
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "bff75bc26198ad6e4472f189bf87112ad5ec8023171f06a62fb393d010f1e557",
+        "bytes": 15075
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "a0929b744880c4deb083898467dc4573f43b5d8a35647496512162d7d350152f",
+        "bytes": 67415
+      }
+    },
+    "2018": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "4159e80927447021857a4deb7a1c548700fbb63353e9f17bb771a10029732979",
+        "bytes": 23695
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "3edb037fda5cf6c7e9f4c938749e6c1a2a48b274d2c80ae1a3b05bd757a27efd",
+        "bytes": 15093
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "6e1544cdc032222ce8d6edc827a4f0bcce4f654136bb7077eeff96aac7057f76",
+        "bytes": 67435
+      }
+    },
+    "2020": {
+      "vi": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 24,
+        "sha256": "051a9e114c39fc1dde726c3a3ff56dd33934410976d842224f1e2de8029dbb8a",
+        "bytes": 23703
+      },
+      "gpp": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 12,
+        "sha256": "13a16a79deb486287338101001124776ae4f232e7d689b6796ee64c25f194477",
+        "bytes": 15070
+      },
+      "climate": {
+        "rows": 39,
+        "complete_measurement_rows": 39,
+        "measurement_columns": 84,
+        "sha256": "46d086405bf30e27ab26d52ace3e9e4f31cab1a2dfe1d23194c6ed87b71ca60b",
+        "bytes": 67498
+      }
+    }
+  }
+}

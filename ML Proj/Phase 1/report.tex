@@ -1,0 +1,294 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,graphicx,amsmath,hyperref}
+\hypersetup{colorlinks=true,urlcolor=blue,linkcolor=blue,pdftitle={County Corn Yield Prediction: Phase 1},pdfauthor={Muhammad Umair Ahmad and Hajira Gul}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\begin{document}
+\begin{titlepage}
+\centering
+{\Large FAST-NUCES\par}
+\vspace{1cm}
+{\large Machine Learning --- Semester 5, Fall 2026\par}
+
+\vspace{1cm}
+{\LARGE\bfseries County Corn Yield Prediction\par}
+\vspace{0.5cm}
+{\Large Phase 1: Base Paper Implementation\par}
+\vspace{1cm}
+\textbf{Selected base paper (Paper 1)}\par
+A Geographically Weighted Random Forest Approach to Predict Corn Yield in the US Corn Belt\par
+Khan, Li and Maimaitijiang (2022)\par
+\vspace{1cm}
+\textbf{Group 25}\par
+Muhammad Umair Ahmad (24i-2545)\par
+Hajira Gul (24i-2081)\par
+\vfill
+\textbf{Full independently extracted dataset experiment.}\par
+Submission date: 17 November 2026
+\end{titlepage}
+\tableofcontents
+\newpage
+\section{Introduction and Problem Understanding}
+The task is to predict annual corn yield at county level in MT/ha. Yield estimates are important for food supply planning and farming decisions. Soil, crop condition, productivity and weather each give a different signal, and the relation of these signals with yield changes from one location to another. The objective is to implement the base methodology, evaluate it on held-out data and check how far the results can be reproduced in practice. The implementation covers the 2006--2020 period and the same 12 states as the paper.
+\section{Base Paper Summary}
+Khan et al.\ \cite{khan} compare MLR, PLSR, SVR, DTR, RFR and GWRFR on soil, vegetation indices, GPP, climate and combined inputs. Remote sensing shows crop condition and productivity. Climate shows the seasonal conditions. Soil describes site properties that stay fairly stable. Local forests handle the geographic variation, therefore the model can learn different relations in different areas. The combined GWRFR in the paper reports $R^2=0.901$ and RMSE $=0.764$ MT/ha. These values belong to the authors and are not measured in this implementation. The local forest here is written in Python and is only an approximation of the R SpatialML code, therefore the results are not an exact copy of the paper.
+\section{Dataset Description}
+The dataset was extracted independently and contains only complete cases. It has 12354 county-year records from 983 counties, 12 states and 15 years. NASS provides 12472 cleaned yield records for the selected geography, and 118 county-years are excluded because they are incomplete. The states are Arkansas, Illinois, Indiana, Iowa, Kansas, Minnesota, Missouri, Nebraska, North Dakota, Ohio, South Dakota and Wisconsin. The target is grain yield, converted from BU/ACRE to MT/ha with the factor 0.0628. All 12354 observations are used in this full run.
+\begin{center}\begin{tabular}{lrl}\toprule
+Group & Features & Source\\\midrule
+Soil & 11 & USDA gSSURGO, 0--100 cm\\
+Vegetation indices & 24 & MODIS MOD13Q1: NDVI and EVI\\
+GPP & 12 & MODIS MOD17A2H\\
+Climate & 84 & PRISM AN81d, seven variables\\
+Full & 131 & Combined predictors\\\bottomrule
+\end{tabular}\end{center}
+The climate variables are precipitation (mm per window), minimum, maximum and mean temperature, mean dewpoint ($^\circ$C), and minimum and maximum VPD (hPa). NDVI and EVI are unitless. GPP is in kg C/m$^2$ per aggregated window and uses the upstream product scale of 0.0001. GEOID and year are used to join the measurements. Geographic identifiers, year and state are kept as metadata only. The coordinates are used to select local neighbours, therefore they are not treated as regression predictors.
+The soil properties are clay, sand, pH, SOC, bulk density, CEC, field capacity, AWC, AWS, Ksat and wilting point. Clay and sand are in percentages, SOC is in g C/m$^2$, bulk density is in g/cm$^3$, CEC is in meq/100 g, water contents and AWC are fractions, AWS is in mm and Ksat is in $\mu$m/s.
+\subsection{Target Summary}
+\begin{center}\small
+\begin{tabular}{lllll}
+\toprule
+N & Minimum & Maximum & Mean & SD \\
+\midrule
+12354 & 0.0000 & 15.4928 & 9.5558 & 2.2753 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\section{Preprocessing}
+\subsection{Upstream county extraction}
+The downloaded CSV files already contain the county measurements. The notebook does not repeat the raster processing. The Earth Engine collections used earlier are \nolinkurl{MODIS/006/MOD13Q1}, \nolinkurl{MODIS/006/MOD17A2H}, \nolinkurl{OREGONSTATE/PRISM/AN81d}, \nolinkurl{USDA/NASS/CDL} and \nolinkurl{TIGER/2018/Counties}. The corn fraction of the same year CDL is used to weight the dynamic measurements on their native predictor grids. There are 12 windows from April 1 to October 1, made of eleven 16-day windows and one shorter final window. Indices, temperatures and VPD are averaged, while precipitation and GPP are summed. GPP composites are assigned by their start date. The MODIS scale factor is 0.0001. For VI, only pixels with SummaryQA $\leq1$ are kept. For GPP, only good MODLAND quality and raw values from 0 to 3000 are kept. Where early CDL coverage is missing, it is not filled with a mask from a later year.
+The soil values use the observed horizon thickness for 0--100 cm, the component percentages and the county overlap areas. The official Valu1 SOC and AWS stock fields are used. The soil means cover all map units in a county and not only corn areas. The county tables are an alternative measured dataset, therefore they can differ from the processed table of the authors, which is not available here.
+\subsection{Notebook cleaning and preparation}
+The notebook selects annual county survey records of total corn grain yield. Unknown or combined counties, malformed identifiers and nonnumeric yields are removed. Duplicate county-years must have the same target. Michigan is removed because it is not one of the selected states. Zero yields from the source are kept. All measurements are converted to numeric and infinite values become missing values. The county-year joins must be one-to-one and the soil joins must be many-to-one, and both are validated. Only complete cases are kept, and no value is imputed or made up. The excluded keys and the missing columns are saved. No categorical encoding is needed. The processed CSV is saved and then reloaded before modeling.
+\subsection{Missing-Value Audit}
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule
+Field(s) & Fields & Missing per field \\
+\midrule
+ndvi\_01 & 1 & 116 \\
+evi\_01 & 1 & 116 \\
+gpp\_01 & 1 & 4 \\
+gpp\_12 & 1 & 1 \\
+ppt\_01 to ppt\_12 & 12 & 1 \\
+tmin\_01 to tmin\_12 & 12 & 1 \\
+tmax\_01 to tmax\_12 & 12 & 1 \\
+tmean\_01 to tmean\_12 & 12 & 1 \\
+tdmean\_01 to tdmean\_12 & 12 & 1 \\
+vpdmin\_01 to vpdmin\_12 & 12 & 1 \\
+vpdmax\_01 to vpdmax\_12 & 12 & 1 \\
+\bottomrule
+\end{tabular}
+\end{center}The counts are per field and they overlap across variables. Together they give 118 excluded county-years. The full audit per field and the excluded keys are saved with the processed dataset.
+\section{Methodology and Implementation}
+\begin{center}\fbox{\parbox{0.9\linewidth}{Downloaded county tables $\rightarrow$ yield cleaning $\rightarrow$ validated joins $\rightarrow$ complete-case dataset $\rightarrow$ shared 70/30 split $\rightarrow$ training-fold scaling and tuning $\rightarrow$ predictions $\rightarrow$ metrics/figures $\rightarrow$ this report.}}\end{center}
+MLR is fitted with ordinary least squares. PLSR is tried with 2 to 7 components. SVR uses an RBF kernel with gamma=scale, C in \{1,10,50\} and epsilon in \{0.1,0.2\}. DTR is tried with depth 5, 10, 15, 20 or unrestricted, minimum split 2, 5 or 10 and minimum leaf 1, 2 or 5. RFR is tried with 100 or 200 trees, depth 10, 20 or unrestricted and minimum leaf 1, 2 or 5. For these four tuned models, the setting with the lowest cross-validated MSE is selected. The global models use a mean and standard deviation transform that is fitted by hand, and it is fitted only on the training fold. MLR solves the least squares problem and PLSR uses PLS1 deflation. SVR uses a pairwise epsilon-insensitive RBF dual solver. It has a coefficient-zero tolerance of 1e-10, a KKT tolerance of 0.001 and an iteration limit of 1000000 that raises an error if the solver does not converge. The trees check all distinct thresholds using weighted squared error. The forests average bootstrap CART trees and all features can be used at each split. Bootstrap multiplicities are counted as rows for the leaf size limits, therefore deterministic ties can differ from library implementations.
+GWRFR fits one global forest and one local forest for each unique test location. Each local fit uses up to 120 nearest training observations. The weights are bi-square, $w_i=[1-(d_i/b)^2]^2$, clipped from below at $10^{-6}$, where $b$ is the maximum neighbour distance plus $10^{-9}$. All forests use 100 trees, depth 15 and leaf size 2. The prediction is $0.75\hat y_{local}+0.25\hat y_{global}$. The coordinates use Euclidean distance in degrees and repeated county-years can fall in the same neighbourhood. These fixed settings are not tuned with CV and are not verified to be equal to SpatialML.
+\subsection{Selected Parameters From This Run}
+\paragraph{SOIL}
+\noindent PLSR: n components=7\par
+\noindent SVR: C=50.0, epsilon=0.2\par
+\noindent DTR: max depth=15, min samples split=5, min samples leaf=2\par
+\noindent RFR: n estimators=200, max depth=10, min samples leaf=5\par
+\paragraph{VI}
+\noindent PLSR: n components=7\par
+\noindent SVR: C=50.0, epsilon=0.2\par
+\noindent DTR: max depth=10, min samples split=2, min samples leaf=5\par
+\noindent RFR: n estimators=200, max depth=None, min samples leaf=1\par
+\paragraph{GPP}
+\noindent PLSR: n components=7\par
+\noindent SVR: C=50.0, epsilon=0.2\par
+\noindent DTR: max depth=10, min samples split=2, min samples leaf=5\par
+\noindent RFR: n estimators=200, max depth=None, min samples leaf=1\par
+\paragraph{CLIMATE}
+\noindent PLSR: n components=7\par
+\noindent SVR: C=10.0, epsilon=0.2\par
+\noindent DTR: max depth=15, min samples split=2, min samples leaf=5\par
+\noindent RFR: n estimators=200, max depth=None, min samples leaf=1\par
+\paragraph{FULL}
+\noindent PLSR: n components=7\par
+\noindent SVR: C=10.0, epsilon=0.2\par
+\noindent DTR: max depth=10, min samples split=2, min samples leaf=5\par
+\noindent RFR: n estimators=200, max depth=None, min samples leaf=1\par
+\section{Experimental Setup}
+The project uses Python, NumPy, pandas, SciPy and Matplotlib. All six models, the scaling, the splitting, the tuning and the regression metrics are written manually with NumPy. SciPy is used only for spatial distances and the normal distribution. The software environment is python: 3.13.5; platform: macOS-26.1-arm64-arm-64bit-Mach-O; numpy: 1.26.4; pandas: 2.2.3; scipy: 1.15.3; compiled manual loops: True; numba: 0.61.0. The run has 8647 training and 3707 held-out observations. The seed is 42. All feature groups use the same random county-year split. Training uses 10-fold cross-validation without shuffling, and the setting with the minimum mean validation MSE is selected. There is no separate validation holdout. Two independent manual CV folds run at the same time. The handwritten SVR and CART loops are compiled with Numba when it is available, and no model library provides their algorithms. All reported experiments used this compiled path. Forests with different tree counts reuse seeded prefixes. Depth and split candidates reuse exact tree pruning. SVR candidates share the kernel of each fold and warm-start the increasing C values. These optimizations keep the full candidate grids and the KKT tolerance, therefore the search is not reduced. NumPy may use the BLAS threads installed on the machine. This run uses 100 trees per GWRFR forest and up to 120 local training observations. The full settings, CV scores, selected parameters, source hashes, input hash and split indices are saved beside the results.
+The split lets different years of the same county appear in both sets. It is not an unseen-county or a future-year experiment, therefore the yearly metrics are only slices of the same held-out set. No GPU is required. The actual elapsed time of the experiment is 29.97 minutes.
+\section{Results and Evaluation}
+\textbf{Full independently extracted dataset experiment.}
+All values below come from the saved predictions of this run. R$^2$, RMSE and MAE are recomputed independently after reloading the CSV. RMSE and MAE are in MT/ha. Moran's I is calculated by first averaging the residuals at unique coordinates and then using eight inverse-distance neighbours with row-normalized weights. The analytical p-value is approximate and the weights are different from the paper. The full spatial diagnostics and the yearly values are saved in CSV files.
+\subsection{SOIL inputs}
+\begin{center}\small
+\begin{tabular}{lllll}
+\toprule
+model & R2 & RMSE & MAE & Moran\_I \\
+\midrule
+MLR & 0.2135 & 2.0367 & 1.6029 & 0.5148 \\
+PLSR & 0.2114 & 2.0394 & 1.6049 & 0.5197 \\
+SVR & 0.5016 & 1.6214 & 1.2172 & 0.0696 \\
+DTR & 0.4997 & 1.6244 & 1.2275 & -0.0102 \\
+RFR & 0.5139 & 1.6012 & 1.2092 & 0.0359 \\
+GWRFR & 0.5006 & 1.6230 & 1.2251 & -0.0095 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\subsection{VI inputs}
+\begin{center}\small
+\begin{tabular}{lllll}
+\toprule
+model & R2 & RMSE & MAE & Moran\_I \\
+\midrule
+MLR & 0.7303 & 1.1928 & 0.9271 & 0.4233 \\
+PLSR & 0.7299 & 1.1937 & 0.9288 & 0.4244 \\
+SVR & 0.8738 & 0.8158 & 0.6026 & 0.1481 \\
+DTR & 0.7200 & 1.2154 & 0.9049 & 0.2378 \\
+RFR & 0.8305 & 0.9454 & 0.7000 & 0.2858 \\
+GWRFR & 0.8763 & 0.8076 & 0.6034 & 0.1342 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\subsection{GPP inputs}
+\begin{center}\small
+\begin{tabular}{lllll}
+\toprule
+model & R2 & RMSE & MAE & Moran\_I \\
+\midrule
+MLR & 0.3676 & 1.8263 & 1.4300 & 0.6178 \\
+PLSR & 0.3677 & 1.8262 & 1.4298 & 0.6177 \\
+SVR & 0.7900 & 1.0525 & 0.7863 & 0.1952 \\
+DTR & 0.5373 & 1.5622 & 1.1856 & 0.3035 \\
+RFR & 0.7327 & 1.1874 & 0.9021 & 0.3611 \\
+GWRFR & 0.8272 & 0.9547 & 0.7236 & 0.1574 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\subsection{CLIMATE inputs}
+\begin{center}\small
+\begin{tabular}{lllll}
+\toprule
+model & R2 & RMSE & MAE & Moran\_I \\
+\midrule
+MLR & 0.5877 & 1.4746 & 1.1420 & 0.4241 \\
+PLSR & 0.5255 & 1.5821 & 1.2209 & 0.4706 \\
+SVR & 0.8438 & 0.9076 & 0.6715 & 0.1085 \\
+DTR & 0.6352 & 1.3872 & 1.0117 & 0.1595 \\
+RFR & 0.8056 & 1.0126 & 0.7555 & 0.2416 \\
+GWRFR & 0.8421 & 0.9126 & 0.6784 & 0.1275 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\subsection{FULL inputs}
+\begin{center}\small
+\begin{tabular}{lllll}
+\toprule
+model & R2 & RMSE & MAE & Moran\_I \\
+\midrule
+MLR & 0.8265 & 0.9566 & 0.7366 & 0.2513 \\
+PLSR & 0.8005 & 1.0259 & 0.7837 & 0.2893 \\
+SVR & 0.9251 & 0.6285 & 0.4626 & 0.0914 \\
+DTR & 0.7728 & 1.0946 & 0.8155 & 0.1592 \\
+RFR & 0.8858 & 0.7762 & 0.5810 & 0.2041 \\
+GWRFR & 0.9053 & 0.7069 & 0.5326 & 0.1073 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\subsection{Combined-Input Figures}
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figs/scatter.png}\caption{Held-out combined-input predictions from this run. Dashed lines indicate equality.}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth]{figs/yearly_rmse.png}\caption{Combined-input errors by held-out year. These are not separate future-year tests.}\end{figure}
+\begin{figure}[htbp]\centering\includegraphics[width=0.85\linewidth]{figs/feature_importance.png}\caption{RFR impurity-based importance; correlated variables can share importance.}\end{figure}
+The same plots for the other feature groups are saved in their result folders.
+\newpage
+\section{Comparison With the Original Paper}
+The paper results and our own results are kept separate. The comparison gives context and is not a controlled reproduction. The county counts, the extraction and quality decisions, the complete-case exclusions, the soil averaging, the data releases and the local algorithm are all different. Hardware and library versions can also change the runtime or the numerical ties. The reference values are copied from figures 5--9 of the base paper for all five feature groups. Where the text of the paper is inconsistent, the figure labels are used.
+\subsection{FULL comparison}
+\begin{center}\small
+\begin{tabular}{lllll}
+\toprule
+model & paper\_R2 & paper\_RMSE & our\_R2 & our\_RMSE \\
+\midrule
+MLR & 0.7920 & 1.1070 & 0.8265 & 0.9566 \\
+PLSR & 0.7910 & 1.1110 & 0.8005 & 1.0259 \\
+SVR & 0.8890 & 0.8110 & 0.9251 & 0.6285 \\
+DTR & 0.7430 & 1.2310 & 0.7728 & 1.0946 \\
+RFR & 0.8280 & 1.0060 & 0.8858 & 0.7762 \\
+GWRFR & 0.9010 & 0.7640 & 0.9053 & 0.7069 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\subsection{VI comparison}
+\begin{center}\small
+\begin{tabular}{lllll}
+\toprule
+model & paper\_R2 & paper\_RMSE & our\_R2 & our\_RMSE \\
+\midrule
+MLR & 0.6480 & 1.4400 & 0.7303 & 1.1928 \\
+PLSR & 0.6480 & 1.4400 & 0.7299 & 1.1937 \\
+SVR & 0.7550 & 1.2020 & 0.8738 & 0.8158 \\
+DTR & 0.6360 & 1.4660 & 0.7200 & 1.2154 \\
+RFR & 0.7400 & 1.2380 & 0.8305 & 0.9454 \\
+GWRFR & 0.8490 & 0.9440 & 0.8763 & 0.8076 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\subsection{GPP comparison}
+\begin{center}\small
+\begin{tabular}{lllll}
+\toprule
+model & paper\_R2 & paper\_RMSE & our\_R2 & our\_RMSE \\
+\midrule
+MLR & 0.5530 & 1.6250 & 0.3676 & 1.8263 \\
+PLSR & 0.5530 & 1.6250 & 0.3677 & 1.8262 \\
+SVR & 0.6850 & 1.3630 & 0.7900 & 1.0525 \\
+DTR & 0.6180 & 1.5020 & 0.5373 & 1.5622 \\
+RFR & 0.6950 & 1.3410 & 0.7327 & 1.1874 \\
+GWRFR & 0.8390 & 0.9740 & 0.8272 & 0.9547 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\subsection{CLIMATE comparison}
+\begin{center}\small
+\begin{tabular}{lllll}
+\toprule
+model & paper\_R2 & paper\_RMSE & our\_R2 & our\_RMSE \\
+\midrule
+MLR & 0.5720 & 1.5890 & 0.5877 & 1.4746 \\
+PLSR & 0.5660 & 1.5990 & 0.5255 & 1.5821 \\
+SVR & 0.7880 & 1.1180 & 0.8438 & 0.9076 \\
+DTR & 0.6150 & 1.5070 & 0.6352 & 1.3872 \\
+RFR & 0.8090 & 1.0610 & 0.8056 & 1.0126 \\
+GWRFR & 0.8420 & 0.9670 & 0.8421 & 0.9126 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\subsection{SOIL comparison}
+\begin{center}\small
+\begin{tabular}{lllll}
+\toprule
+model & paper\_R2 & paper\_RMSE & our\_R2 & our\_RMSE \\
+\midrule
+MLR & 0.1460 & 2.2450 & 0.2135 & 2.0367 \\
+PLSR & 0.1460 & 2.2450 & 0.2114 & 2.0394 \\
+SVR & 0.4240 & 1.8440 & 0.5016 & 1.6214 \\
+DTR & 0.4850 & 1.7430 & 0.4997 & 1.6244 \\
+RFR & 0.4860 & 1.7420 & 0.5139 & 1.6012 \\
+GWRFR & 0.5010 & 1.7150 & 0.5006 & 1.6230 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\section{Discussion and Conclusion}
+In this run, SVR gives the lowest combined-input RMSE of 0.6285 MT/ha, with $R^2$=0.9251. DTR gives the largest combined-input RMSE of 1.0946. The best single input group is VI with GWRFR, which has an RMSE of 0.8076 MT/ha. The best combined model reduces this error by 0.1792 MT/ha. For full inputs, GWRFR reduces the RMSE by 0.0693 MT/ha compared to RFR. The hyperparameters of the two models are also different, therefore this is not a controlled test of spatial weighting alone. The pooled residual Moran's I is 0.1073 for GWRFR and 0.2041 for RFR. These rankings are valid only for this run and this evaluation split.\par The main implementation challenges are the different source schemas, the missing seasonal measurements, the alignment of county keys, the consistency of units and the cost of fitting local forests again and again. Complete-case filtering can underrepresent counties that are early or poorly observed. Soil is static and covers the whole county, while the dynamic features are weighted by crop fractions. A random county-year split can benefit from the same counties appearing in several years, therefore the scores can be optimistic. Moran's test uses approximate weights based on degrees. The exact data of the authors and the SpatialML implementation were not reproduced. The results of the full cohort are specific to this independent dataset.
+\par Phase 2 should add county-blocked and chronological validation, geodesic distances, tuned spatial bandwidth and blending, and uncertainty analysis.
+\begin{thebibliography}{9}
+\bibitem{khan} Khan, S. N., Li, D., and Maimaitijiang, M. (2022). A Geographically Weighted Random Forest Approach to Predict Corn Yield in the US Corn Belt. Remote Sensing, 14(12), 2843. \url{https://doi.org/10.3390/rs14122843}.
+\bibitem{nass} USDA NASS. Quick Stats county yield data. \url{https://quickstats.nass.usda.gov/}; bulk data: \url{https://www.nass.usda.gov/datasets/index.php}.
+\bibitem{soil} USDA NRCS. Gridded Soil Survey Geographic Database (gSSURGO), state releases. \url{https://www.nrcs.usda.gov/resources/data-and-reports/gridded-soil-survey-geographic-gssurgo-database}.
+\bibitem{ee} Google Earth Engine Data Catalog. MOD13Q1, MOD17A2H, PRISM AN81d, USDA NASS CDL and TIGER counties; exact collection identifiers are documented above. \url{https://developers.google.com/earth-engine/datasets}.
+\bibitem{manual} Hastie, Tibshirani and Friedman. The Elements of Statistical Learning, second edition (2009). Least squares, partial least squares, support vector machines and tree ensembles. \url{https://hastie.su.domains/ElemStatLearn/}.
+\bibitem{modis} NASA LP DAAC. MOD17A2H Version 6 GPP, \url{https://doi.org/10.5067/MODIS/MOD17A2H.006}; product bands and scale: \url{https://developers.google.com/earth-engine/datasets/catalog/MODIS_006_MOD17A2H}.
+\bibitem{prism} PRISM Climate Group, Oregon State University. Daily AN81d climate measurements and units: \url{https://developers.google.com/earth-engine/datasets/catalog/OREGONSTATE_PRISM_AN81d}.
+\bibitem{numba} Numba project. Compiling Python code with jit. \url{https://numba.readthedocs.io/en/stable/user/jit.html}.
+\bibitem{libraries} NumPy, pandas, SciPy and Matplotlib project documentation: \url{https://numpy.org/doc/}, \url{https://pandas.pydata.org/docs/}, \url{https://docs.scipy.org/doc/}, \url{https://matplotlib.org/stable/}. Installed versions are recorded with this run.
+\end{thebibliography}
+\end{document}

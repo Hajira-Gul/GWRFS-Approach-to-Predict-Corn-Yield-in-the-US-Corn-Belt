@@ -1,0 +1,47 @@
+{
+  "MLR": {
+    "parameters": "Manual least squares; no tuning"
+  },
+  "PLSR": {
+    "best_params": {
+      "n_components": 7
+    },
+    "cv_rmse": 1.0191024181872272
+  },
+  "SVR": {
+    "best_params": {
+      "C": 10.0,
+      "epsilon": 0.2
+    },
+    "cv_rmse": 0.6436355326140927,
+    "solver": {
+      "iterations": 78624,
+      "kkt_violation": 8.216777790792662e-05,
+      "dual_sum": -1.4210854715202004e-14
+    }
+  },
+  "DTR": {
+    "best_params": {
+      "max_depth": 10,
+      "min_samples_split": 2,
+      "min_samples_leaf": 5
+    },
+    "cv_rmse": 1.0958616969157084
+  },
+  "RFR": {
+    "best_params": {
+      "n_estimators": 200,
+      "max_depth": null,
+      "min_samples_leaf": 1
+    },
+    "cv_rmse": 0.7947040436098559
+  },
+  "GWRFR": {
+    "n_neighbors": 120,
+    "n_estimators": 100,
+    "max_depth": 15,
+    "min_samples_leaf": 2,
+    "local_weight": 0.75,
+    "random_state": 42
+  }
+}

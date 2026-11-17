@@ -1,0 +1,333 @@
+{
+  "project": "just-for-fun-483407",
+  "geoids": [
+    "05001",
+    "05003",
+    "05017",
+    "05021",
+    "05029",
+    "05031",
+    "05033",
+    "05035",
+    "05037",
+    "05041",
+    "05043",
+    "05045",
+    "05047",
+    "05055",
+    "05063",
+    "05067",
+    "05069",
+    "05071",
+    "05073",
+    "05075",
+    "05077",
+    "05079",
+    "05081",
+    "05083",
+    "05085",
+    "05091",
+    "05093",
+    "05095",
+    "05107",
+    "05111",
+    "05115",
+    "05117",
+    "05119",
+    "05121",
+    "05123",
+    "05131",
+    "05145",
+    "05147",
+    "05149"
+  ],
+  "tasks": {
+    "corn_vi_2006": {
+      "id": "NLNVPYMGR4VQ3K4UUPQGAA5Z",
+      "family": "vi",
+      "year": 2006,
+      "state": "READY"
+    },
+    "corn_gpp_2006": {
+      "id": "RE36OKENDTMNHDYSBT44KSOS",
+      "family": "gpp",
+      "year": 2006,
+      "state": "READY"
+    },
+    "corn_climate_2006": {
+      "id": "DDTY6VMX6ZLAPPMPMUPXIKJ7",
+      "family": "climate",
+      "year": 2006,
+      "state": "READY"
+    },
+    "corn_vi_2007": {
+      "id": "GZB7TFDE4WQ3L5KQFQ32GMTR",
+      "family": "vi",
+      "year": 2007,
+      "state": "READY"
+    },
+    "corn_gpp_2007": {
+      "id": "DZDFKU3R6WV6DCVDTWPI4YIS",
+      "family": "gpp",
+      "year": 2007,
+      "state": "READY"
+    },
+    "corn_climate_2007": {
+      "id": "FABUUJ4Q7HMJKJYC6AWA4W6G",
+      "family": "climate",
+      "year": 2007,
+      "state": "READY"
+    },
+    "corn_vi_2008": {
+      "id": "KHRJZVDM5ONNBDI4PKVKQNUL",
+      "family": "vi",
+      "year": 2008,
+      "state": "READY"
+    },
+    "corn_gpp_2008": {
+      "id": "C7MUF4PYPCKFUYTSVFWFBQJT",
+      "family": "gpp",
+      "year": 2008,
+      "state": "READY"
+    },
+    "corn_climate_2008": {
+      "id": "KWD73SQCTLU4HTP54CFKIPWB",
+      "family": "climate",
+      "year": 2008,
+      "state": "READY"
+    },
+    "corn_vi_2009": {
+      "id": "A4HKQLUI3BMQXEQBD7LPC2QI",
+      "family": "vi",
+      "year": 2009,
+      "state": "READY"
+    },
+    "corn_gpp_2009": {
+      "id": "GCEQCXTTFBWIQSB3Q5ILHK2R",
+      "family": "gpp",
+      "year": 2009,
+      "state": "READY"
+    },
+    "corn_climate_2009": {
+      "id": "UOB2E7MP2JAHCQ7SW5REGEDQ",
+      "family": "climate",
+      "year": 2009,
+      "state": "READY"
+    },
+    "corn_vi_2010": {
+      "id": "7LH3FW22QYPNAOZD5TD3ANB7",
+      "family": "vi",
+      "year": 2010,
+      "state": "READY"
+    },
+    "corn_gpp_2010": {
+      "id": "FJHJDVNAA22IBHKJOHFQ3DYN",
+      "family": "gpp",
+      "year": 2010,
+      "state": "READY"
+    },
+    "corn_climate_2010": {
+      "id": "3P4YP5PPTD36UR6GEYETSHPC",
+      "family": "climate",
+      "year": 2010,
+      "state": "READY"
+    },
+    "corn_vi_2011": {
+      "id": "MY4I3H43LGSD4LMRPXHEGDLC",
+      "family": "vi",
+      "year": 2011,
+      "state": "READY"
+    },
+    "corn_gpp_2011": {
+      "id": "KG4VAA63CEJE3E2KPXBLXUPK",
+      "family": "gpp",
+      "year": 2011,
+      "state": "READY"
+    },
+    "corn_climate_2011": {
+      "id": "3BNY5GJOMBYSTZ4LN2BX5DRK",
+      "family": "climate",
+      "year": 2011,
+      "state": "READY"
+    },
+    "corn_vi_2012": {
+      "id": "ZRH7LTIFLNZO5DILP6ZAGZ4B",
+      "family": "vi",
+      "year": 2012,
+      "state": "READY"
+    },
+    "corn_gpp_2012": {
+      "id": "5A6SBUWVBULVGN5SOFUCLOOQ",
+      "family": "gpp",
+      "year": 2012,
+      "state": "READY"
+    },
+    "corn_climate_2012": {
+      "id": "AIAQHTHNGUOOFZWKKZDNBLZQ",
+      "family": "climate",
+      "year": 2012,
+      "state": "READY"
+    },
+    "corn_vi_2013": {
+      "id": "BHAXSEKGQHM4ZHPM6VQ547GU",
+      "family": "vi",
+      "year": 2013,
+      "state": "READY"
+    },
+    "corn_gpp_2013": {
+      "id": "7XYVHWPR4LC4F6EUAOKMPKP3",
+      "family": "gpp",
+      "year": 2013,
+      "state": "READY"
+    },
+    "corn_climate_2013": {
+      "id": "4TE2ZZKUR2EHL72VAUMZ4MKQ",
+      "family": "climate",
+      "year": 2013,
+      "state": "READY"
+    },
+    "corn_vi_2014": {
+      "id": "ZRXYILKU6LSRVQUUBHN4S4EG",
+      "family": "vi",
+      "year": 2014,
+      "state": "READY"
+    },
+    "corn_gpp_2014": {
+      "id": "NCQZAB2DPKH5GVGUZC23S7MN",
+      "family": "gpp",
+      "year": 2014,
+      "state": "READY"
+    },
+    "corn_climate_2014": {
+      "id": "SX3ALCDCQFTYWPED5XFBS5AO",
+      "family": "climate",
+      "year": 2014,
+      "state": "READY"
+    },
+    "corn_vi_2015": {
+      "id": "H3SNIHDL7BO74TW7LS6OK5LF",
+      "family": "vi",
+      "year": 2015,
+      "state": "READY"
+    },
+    "corn_gpp_2015": {
+      "id": "MEMXP6GE54H7DQTJHQ4CHW53",
+      "family": "gpp",
+      "year": 2015,
+      "state": "READY"
+    },
+    "corn_climate_2015": {
+      "id": "SQU7ZAZPGKUIY5BNC7CSVA5F",
+      "family": "climate",
+      "year": 2015,
+      "state": "READY"
+    },
+    "corn_vi_2016": {
+      "id": "UQEFV5DNAOUEWI4BZUKNLZ6O",
+      "family": "vi",
+      "year": 2016,
+      "state": "READY"
+    },
+    "corn_gpp_2016": {
+      "id": "SDA5CFK2MZSTZAMG6H6JRCCB",
+      "family": "gpp",
+      "year": 2016,
+      "state": "READY"
+    },
+    "corn_climate_2016": {
+      "id": "R5EQNRZI3LGXEUD3W4YIYBMI",
+      "family": "climate",
+      "year": 2016,
+      "state": "READY"
+    },
+    "corn_vi_2017": {
+      "id": "GE7WZSIQLRMGP3IV34BYD5RA",
+      "family": "vi",
+      "year": 2017,
+      "state": "READY"
+    },
+    "corn_gpp_2017": {
+      "id": "ALFWTXQDJQXTJ3Q446VV3FU4",
+      "family": "gpp",
+      "year": 2017,
+      "state": "READY"
+    },
+    "corn_climate_2017": {
+      "id": "BV3DBVEFFDV7SIATY25BLXUQ",
+      "family": "climate",
+      "year": 2017,
+      "state": "READY"
+    },
+    "corn_vi_2018": {
+      "id": "OYSFP2CBVXI6Y4J5I4ZH5Z7F",
+      "family": "vi",
+      "year": 2018,
+      "state": "READY"
+    },
+    "corn_gpp_2018": {
+      "id": "6TPRW5W3P7VAM6MYJWMUTXDS",
+      "family": "gpp",
+      "year": 2018,
+      "state": "READY"
+    },
+    "corn_climate_2018": {
+      "id": "KQGHHF2KTJSQCMYJ6FSRGS5W",
+      "family": "climate",
+      "year": 2018,
+      "state": "READY"
+    },
+    "corn_vi_2019": {
+      "id": "6J25BLEU4CKONTHVJRVDYAMB",
+      "family": "vi",
+      "year": 2019,
+      "state": "READY"
+    },
+    "corn_gpp_2019": {
+      "id": "2XGL3RYFPEZTOEEA2RGKMLJM",
+      "family": "gpp",
+      "year": 2019,
+      "state": "READY"
+    },
+    "corn_climate_2019": {
+      "id": "Z6LAWVD4ATYE54NLD3OTRWZT",
+      "family": "climate",
+      "year": 2019,
+      "state": "READY"
+    },
+    "corn_vi_2020": {
+      "id": "EX34UFKTV247OYLELJJ5EPZP",
+      "family": "vi",
+      "year": 2020,
+      "state": "READY"
+    },
+    "corn_gpp_2020": {
+      "id": "RXVUCFT6D42R6LLFVMUDWXHK",
+      "family": "gpp",
+      "year": 2020,
+      "state": "READY"
+    },
+    "corn_climate_2020": {
+      "id": "D3IHS6IW5IYLRBOPB2J75ZKZ",
+      "family": "climate",
+      "year": 2020,
+      "state": "READY"
+    }
+  },
+  "downloads": {},
+  "method": {
+    "sources": {
+      "vi": "MODIS/006/MOD13Q1",
+      "gpp": "MODIS/006/MOD17A2H",
+      "climate": "OREGONSTATE/PRISM/AN81d"
+    },
+    "windows": "Apr1; 11x16 days plus final shorter bin ending Oct1",
+    "vi_qa": "SummaryQA <= 1",
+    "gpp_qa": "MODLAND good; raw GPP 0..3000",
+    "modis_scale": 0.0001,
+    "gpp_aggregation": "sum native 8-day composites by start timestamp",
+    "precipitation": "sum",
+    "other_dynamic_variables": "mean",
+    "corn_mask": "same-year CDL corn fraction at each native predictor grid",
+    "soil": "not included by this downloader"
+  }
+}

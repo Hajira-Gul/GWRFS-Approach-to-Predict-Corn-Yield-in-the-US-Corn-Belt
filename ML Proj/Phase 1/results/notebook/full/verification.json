@@ -1,0 +1,182 @@
+[
+  {
+    "group": "soil",
+    "model": "MLR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "soil",
+    "model": "PLSR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "soil",
+    "model": "SVR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "soil",
+    "model": "DTR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "soil",
+    "model": "RFR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "soil",
+    "model": "GWRFR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "vi",
+    "model": "MLR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "vi",
+    "model": "PLSR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "vi",
+    "model": "SVR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "vi",
+    "model": "DTR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "vi",
+    "model": "RFR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "vi",
+    "model": "GWRFR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "gpp",
+    "model": "MLR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "gpp",
+    "model": "PLSR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "gpp",
+    "model": "SVR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "gpp",
+    "model": "DTR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "gpp",
+    "model": "RFR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "gpp",
+    "model": "GWRFR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "climate",
+    "model": "MLR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "climate",
+    "model": "PLSR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "climate",
+    "model": "SVR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "climate",
+    "model": "DTR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "climate",
+    "model": "RFR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "climate",
+    "model": "GWRFR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "full",
+    "model": "MLR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "full",
+    "model": "PLSR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "full",
+    "model": "SVR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "full",
+    "model": "DTR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "full",
+    "model": "RFR",
+    "verified": true,
+    "test_rows": 3707
+  },
+  {
+    "group": "full",
+    "model": "GWRFR",
+    "verified": true,
+    "test_rows": 3707
+  }
+]

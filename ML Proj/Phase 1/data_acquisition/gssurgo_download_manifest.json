@@ -1,0 +1,90 @@
+{
+  "files": [
+    {
+      "state": "AR",
+      "name": "gSSURGO_AR.7z",
+      "id": 2550626761758,
+      "bytes": 296124532,
+      "sha256": "34c348e9c0ddf72009fb9959d30233c501818e3e95b8c9cd1445ab29d2804122"
+    },
+    {
+      "state": "IL",
+      "name": "gSSURGO_IL.7z",
+      "id": 2550641144642,
+      "bytes": 824476406,
+      "sha256": "78d561226590826d5f90ca5cc9774c5b1ee744894172288354c6f9ead604e7df"
+    },
+    {
+      "state": "IN",
+      "name": "gSSURGO_IN.7z",
+      "id": 2550648647476,
+      "bytes": 665359777,
+      "sha256": "c4f2c14644fcabd63ca0e4a6fb54865871aac863a7037a4587ce0b41b430266e"
+    },
+    {
+      "state": "KS",
+      "name": "gSSURGO_KS.7z",
+      "id": 2550649187674,
+      "bytes": 504658659,
+      "sha256": "4f5b766be54aeb384edaa32d7853d59ed96c3a0cb92b7dbf40034d7b6f35301c"
+    },
+    {
+      "state": "IA",
+      "name": "gSSURGO_IA.7z",
+      "id": 2550637909501,
+      "bytes": 1175553479,
+      "sha256": "2c35b855ff61cd1332c97555fc06afa0bde41f88bf8531fa1d407e0cb67f47b8"
+    },
+    {
+      "state": "MN",
+      "name": "gSSURGO_MN.7z",
+      "id": 2495825850481,
+      "bytes": 1104998038,
+      "sha256": "2fc703119550ee78aa45fe9dbc94a2a34ff6e208ae03a9d66ebe9f5a91393fb7"
+    },
+    {
+      "state": "MO",
+      "name": "gSSURGO_MO.7z",
+      "id": 2495825970875,
+      "bytes": 700126673,
+      "sha256": "3e75088646d978fe04e3f2d89d9e726ecfd20aa534e65406932b139fe644027e"
+    },
+    {
+      "state": "NE",
+      "name": "gSSURGO_NE.7z",
+      "id": 2495831862960,
+      "bytes": 640496712,
+      "sha256": "72cef9658dd4b92ce02797cfd8e361db8904cac916e7af132bf0c1ef6a32624b"
+    },
+    {
+      "state": "OH",
+      "name": "gSSURGO_OH.7z",
+      "id": 2495835707698,
+      "bytes": 710439071,
+      "sha256": "b9852168edf524c9578ee2eea6c997f960624319c45075c9999d5018e0655640"
+    },
+    {
+      "state": "ND",
+      "name": "gSSURGO_ND.7z",
+      "id": 2495827338382,
+      "bytes": 849688002,
+      "sha256": "359373cc83446e6be74c4266c94d9953fd65f9ff2a9138883580ee98689666ce"
+    },
+    {
+      "state": "SD",
+      "name": "gSSURGO_SD.7z",
+      "id": 2553358678818,
+      "bytes": 681353727,
+      "sha256": "824b105191a8831a0e09ea1b826294f04f3f00235c8c513159704a7d5548324c"
+    },
+    {
+      "state": "WI",
+      "name": "gSSURGO_WI.7z",
+      "id": 2495843984553,
+      "bytes": 799128406,
+      "sha256": "2339c691c693466e8d1babbe222b3ac1f5a70891d227819c07d6abae593eafb5"
+    }
+  ],
+  "listing": "https://nrcs.app.box.com/v/soils/folder/233398887779",
+  "archives_retained": false
+}

@@ -1,0 +1,12 @@
+{
+  "source": "https://www.nass.usda.gov/sites/default/files/datasets/qs.crops_20261117.txt.gz",
+  "compressed_source_sha256": "308cb81ee197d1fa4cd4326b9b55fc02df941558e0597872ee158e149231e8b7",
+  "source_rows_scanned": 23954222,
+  "arkansas_raw_rows": 411,
+  "arkansas_clean_rows": 411,
+  "arkansas_counties": 39,
+  "extended_rows": 13342,
+  "selection": "SURVEY, COUNTY, YEAR, TOTAL, exact corn-grain yield BU/ACRE, 2006\u20132020, real county ANSI",
+  "unit_conversion": 0.0628,
+  "source_csv": "data/raw/nass_additional/Arkansas_crop.csv"
+}
