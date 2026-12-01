@@ -183,7 +183,4 @@ or download. Acquisition scripts, duplicate model implementations, shell wrapper
 and their tests have been removed. `main_all_models.ipynb` is the only project
 implementation file.
 
-Submit the `Phase 1` folder with `report.tex` and `report.pdf`. Exclude
-the workspace-level `.venv` runtime. Large source archives, extracted databases
-and temporary execution checks are not retained. The county tables, provenance,
-verified baseline artifacts and environment records remain.
+ 
