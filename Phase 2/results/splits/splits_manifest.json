@@ -1,0 +1,28 @@
+{
+  "seed": 42,
+  "dataset": "corn_belt_modeling_dataset.csv",
+  "dataset_sha256": "e6bc0e198dd53d08b360bea4077508438affc5dff9bed3fe36f52dfcb17a02fc",
+  "rows": 12354,
+  "counties": 983,
+  "states": [
+    "ARKANSAS",
+    "ILLINOIS",
+    "INDIANA",
+    "IOWA",
+    "KANSAS",
+    "MINNESOTA",
+    "MISSOURI",
+    "NEBRASKA",
+    "NORTH DAKOTA",
+    "OHIO",
+    "SOUTH DAKOTA",
+    "WISCONSIN"
+  ],
+  "predictors": 131,
+  "files": [
+    "random_70_30.csv",
+    "spatial_county_folds.csv",
+    "spatial_loso.csv",
+    "temporal_splits.csv"
+  ]
+}
