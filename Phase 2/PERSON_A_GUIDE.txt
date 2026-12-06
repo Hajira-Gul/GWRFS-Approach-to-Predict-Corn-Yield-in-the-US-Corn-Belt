@@ -74,30 +74,30 @@ IMPORTANT RULES:
 
 3. YOUR STEP-BY-STEP CODING CHECKLIST (`01_personA_spatial_models.ipynb`)
 --------------------------------------------------------------------------------
-STEP A1 — Helper Functions (Metrics & Geodesic Distance)
-  [ ] Implement `haversine_km(coords_a, coords_b)` returning pairwise geodesic
+STEP A1 — Helper Functions (Metrics & Geodesic Distance)  [DONE]
+  [x] Implement `haversine_km(coords_a, coords_b)` returning pairwise geodesic
       distances in kilometers (Earth radius R = 6371.0 km).
-  [ ] Implement `eval_metrics(y_true, y_pred)` returning R2, RMSE, MAE, Bias
+  [x] Implement `eval_metrics(y_true, y_pred)` returning R2, RMSE, MAE, Bias
       (`mean(y_pred - y_true)`).
-  [ ] Implement `geodesic_morans_i(residuals, coords, k=8)` using county-averaged
+  [x] Implement `geodesic_morans_i(residuals, coords, k=8)` using county-averaged
       residuals and Haversine km inverse-distance 8-NN row-standardized weights.
 
-STEP A2 — Evaluate Phase 1 Baselines Across All 3 Regimes
-  [ ] Run `MLR`, `RFR`, `SVR`, and `Base-GWRFR` (exact Phase 1 settings:
+STEP A2 — Evaluate Phase 1 Baselines Across All 3 Regimes  [DONE]
+  [x] Run `MLR`, `RFR`, `SVR`, and `Base-GWRFR` (exact Phase 1 settings:
       Euclidean degrees, k=120 observations, alpha=0.75, 100 trees, depth=15,
       leaf=2, all features) on:
         1) `random_70_30`
         2) `spatial_county_folds` (5-fold unseen counties)
         3) `temporal_future` (train 2006–2016 -> test 2017–2020)
-  [ ] Verify your `random_70_30` numbers roughly match Phase 1 (sanity check!).
-  [ ] Log how much each model drops when moving from Random -> Spatial -> Temporal.
-  [ ] Save predictions & metrics to `results/person_a/baselines_metrics.csv`.
+  [x] Verify your `random_70_30` numbers roughly match Phase 1 (sanity check!).
+  [x] Log how much each model drops when moving from Random -> Spatial -> Temporal.
+  [x] Save predictions & metrics to `results/person_a/baselines_metrics.csv`.
 
-STEP A3 — Controlled Ablation Study of Improved GWRFR (`Geo-GWRFR`)
+STEP A3 — Controlled Ablation Study of Improved GWRFR (`Geo-GWRFR`)  [PARTIAL: only Ablation 0 done]
   Start from a FAIR base RFR (same tuned tree hyperparameters as global RFR)
   and turn on ONE improvement at a time (keep every intermediate score!):
-  [ ] Ablation 0: `Base-GWRFR` (Phase 1 fixed settings)
-  [ ] Ablation 1: `+ max_features` subsampling (e.g., `max_features=0.33` or `"sqrt"`)
+  [x] Ablation 0: `Base-GWRFR` (Phase 1 fixed settings)
+  [x] Ablation 1: `+ max_features` subsampling (e.g., `max_features=0.33` or `"sqrt"`)
   [ ] Ablation 2: `+ Haversine (km)` geodesic distance instead of degree Euclidean
   [ ] Ablation 3: `+ County-distinct neighborhoods` (pick k nearest unique counties
       or exclude distance-0 self-county dominance so neighbors are truly spatial)
