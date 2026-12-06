@@ -1,0 +1,16 @@
+regime,model,runtime_sec
+temporal_future,Ablation3_county_distinct,233.91074149999983
+temporal_future,Ablation4_cv_tuned,407.1529386999992
+temporal_future,Ablation5_detrend,331.25695559999986
+random_70_30,SVR,19.620053499998903
+random_70_30,GWSVR,6.29853920000096
+random_70_30,HistGradientBoosting,13.450839999999516
+random_70_30,HistGradientBoosting+IDW,18.28037890000087
+spatial_county_folds,SVR,150.51589869999952
+spatial_county_folds,GWSVR,7.7917381999996
+spatial_county_folds,HistGradientBoosting,33.09013099999902
+spatial_county_folds,HistGradientBoosting+IDW,61.849296700000195
+temporal_future,SVR,29.485482899999624
+temporal_future,GWSVR,6.470365499999389
+temporal_future,HistGradientBoosting,7.22332649999953
+temporal_future,HistGradientBoosting+IDW,13.664461800000936
