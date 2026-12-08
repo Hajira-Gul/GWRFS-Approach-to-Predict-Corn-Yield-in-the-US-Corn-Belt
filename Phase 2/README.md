@@ -30,7 +30,7 @@ python -m pip install numpy pandas scipy scikit-learn matplotlib joblib jupyterl
 ```bash
 git clone https://github.com/Hajira-Gul/GWRFS-Approach-to-Predict-Corn-Yield-in-the-US-Corn-Belt.git 
 cd GWRFS-Approach-to-Predict-Corn-Yield-in-the-US-Corn-Belt
-
+```
 ## Dataset
 
 The notebook reads `data/corn_belt_modeling_dataset.csv`. The checked-in dataset contains 12,354 county-year rows for 983 counties in 12 states from 2006 to 2020, with 131 predictors and the county yield target. The source data were independently extracted for Phase 1. See the repository root README and Phase 1 data-acquisition notes for source details.
