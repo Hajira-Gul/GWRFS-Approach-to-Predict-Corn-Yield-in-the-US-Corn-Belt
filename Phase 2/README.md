@@ -26,8 +26,10 @@ source .venv/bin/activate
 python -m pip install --upgrade pip
 python -m pip install numpy pandas scipy scikit-learn matplotlib joblib jupyterlab
 ```
-
-The repository does not currently include a Phase 2 `requirements.txt`. The package list above reflects imports used by `merged.ipynb`.
+# Clone the Repository and Enter the Folder
+```bash
+git clone https://github.com/Hajira-Gul/GWRFS-Approach-to-Predict-Corn-Yield-in-the-US-Corn-Belt.git 
+cd GWRFS-Approach-to-Predict-Corn-Yield-in-the-US-Corn-Belt
 
 ## Dataset
 
@@ -85,19 +87,18 @@ The current files already follow a useful separation between data, splits, tabul
 ```text
 Phase 2/
 ├── README.md
-├── notebooks/
-│   ├── 00_setup_splits.ipynb
-│   └── 01_phase2_experiments.ipynb
+├── 00_setup_splits.ipynb
+├── merged.ipynb
 ├── data/
 │   └── corn_belt_modeling_dataset.csv
 ├── results/
 │   ├── splits/
 │   ├── tables/
 │   └── figures/
-├── paper/
-│   ├── research_paper.tex
+├── research_article.zip/
+│   ├── research_article.tex
 │   └── references.bib
-└── requirements.txt
+
 ```
 
-This is a suggested organization only. The current notebook expects the existing paths `00_setup_splits.ipynb`, `merged.ipynb`, `data/`, and `results/`; moving files requires updating those paths in the notebook and paper. Use descriptive file names such as `01_phase2_experiments.ipynb`, `future_year_metrics.csv`, and `fig03_leadtime_curve.png` when renaming or reorganizing files.
+
